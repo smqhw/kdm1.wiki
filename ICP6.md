@@ -8,5 +8,23 @@ In this ICP i have learnt Topic  Modeling is a technique to extract the hidden t
 
 <img src="https://user-images.githubusercontent.com/77996454/109591834-43927e80-7adc-11eb-9b81-47a390c6b6ca.png" alt="alt text" width="700" height="350">
 
-
+<img src=(https://user-images.githubusercontent.com/77996454/109592403-35912d80-7add-11eb-856e-d780b7cfb40f.png" alt="alt text" width="700" height="350">
+,img src="https://user-images.githubusercontent.com/77996454/109592416-3e81ff00-7add-11eb-94e8-32346a224058.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592543-6d987080-7add-11eb-8c23-b238ce050c86.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592544-6d987080-7add-11eb-861e-73f9ce09d106.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592546-6e310700-7add-11eb-936c-f626aa3b880a.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592547-6e310700-7add-11eb-96bd-80b8162a081a.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592548-6e310700-7add-11eb-8902-acc9e5c17d8a.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592550-6e310700-7add-11eb-8303-c960d52a528c.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592551-6ec99d80-7add-11eb-9c0c-e9c5c10afdf9.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592552-6ec99d80-7add-11eb-8dd6-60136cc301fc.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592554-6ec99d80-7add-11eb-9ff7-eaba15365f24.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592555-6ec99d80-7add-11eb-946e-c1295a70ecef.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592556-6f623400-7add-11eb-9126-6248c6f68b53.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592557-6f623400-7add-11eb-9d1b-a8dc555e8336.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592558-6f623400-7add-11eb-8c94-6e98bb097253.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592560-6f623400-7add-11eb-8907-a19311803f8a.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592561-6f623400-7add-11eb-82d6-a5bfacda6158.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109592562-6ffaca80-7add-11eb-8279-e040dc574e81.png"
+alt="alt text" width="700" height="350">
  
