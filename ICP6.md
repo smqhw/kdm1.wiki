@@ -6,7 +6,7 @@ In this ICP i have learnt Topic  Modeling is a technique to extract the hidden t
 
 3. Design/ Implementations
 
-<img src="https://user-images.githubusercontent.com/77996454/109591834-43927e80-7adc-11eb-9b81-47a390c6b6ca.png"alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/109591834-43927e80-7adc-11eb-9b81-47a390c6b6ca.png" alt="alt text" width="700" height="350">
 
 
  
