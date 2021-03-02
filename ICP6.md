@@ -29,5 +29,8 @@ In this ICP i have learnt Topic  Modeling is a technique to extract the hidden t
 alt="alt text" width="700" height="350">
 
 4. Video
+Added in code ICP6 video file
 
- 
+5.Conclusion
+
+Overall when the hyperparameter values are changed then simultaneously coherence score and visualizing is also getting change whenever we run code for multiple times the visualization of topic models are concatenating or separating each other when the coherence score is >4 then it is good gives average of the distances between words.
