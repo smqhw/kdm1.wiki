@@ -10,7 +10,9 @@ I created 4 sub-object properties that each one has its own characteristics. [ha
 
 
 2. Report the predicates:
-In the Individuals, I have created "Male" and "Female" under the Gender class, and Mary under the Person class. Also, I added property assertions for Mary.
+In the Individuals, I have created "Male" and "Female" under the Gender class, and Mary under the Person class.
+<img src="https://user-images.githubusercontent.com/77996454/110413339-adba9e80-805b-11eb-8584-07a46ec8722b.png" alt="alt text" width="700" height="350">
+
 
 The only thing I did in the Data Properties is creating a sub-property called "fullName" that has a specific domain and range.
 
