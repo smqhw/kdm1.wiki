@@ -25,3 +25,5 @@ SPARQL Query
  
 
 Display your ontology using VOWL
+
+<img src="https://user-images.githubusercontent.com/77996454/110413848-97f9a900-805c-11eb-82ac-288f76322226.png" alt="alt text" width="700" height="350">
