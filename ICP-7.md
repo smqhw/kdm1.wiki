@@ -6,6 +6,8 @@ In the screenshot below, we can see the list of subclasses as well as the descri
 <img src="https://user-images.githubusercontent.com/77996454/110412521-536d0e00-805a-11eb-86a8-896c9e041cca.png" alt="alt text" width="700" height="350">
 I created 4 sub-object properties that each one has its own characteristics. [hasChild and hasParent properties inverse to each other], [hasGender has a specific domain and range.], and [hasSibling property is Symmetric and Irreflexive Characteristics]
 
+<img src="https://user-images.githubusercontent.com/77996454/110413057-384ece00-805b-11eb-87f9-b5ff79d33ed4.png" alt="alt text" width="700" height="350">
+
 
 2. Report the predicates:
 In the Individuals, I have created "Male" and "Female" under the Gender class, and Mary under the Person class. Also, I added property assertions for Mary.
