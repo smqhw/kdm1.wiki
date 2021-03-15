@@ -4,7 +4,8 @@ In this ICP, we will extract subject-object-verb triplets from some text abstrac
 
 <img src="https://user-images.githubusercontent.com/77996454/111199744-60788880-8597-11eb-9a85-45f268829ceb.png" alt="alt text" width="700" height="350">
 
- 
+<img src="https://user-images.githubusercontent.com/77996454/111199781-6b331d80-8597-11eb-918b-8c843764fa5d.png" alt="alt text" width="700" height="350">
+
 First, our code. This is a simple task: open the desired file, use spaCy to perform the NLP extraction, and print the results. The texts I am using are the same as in ICP5, concerning the nature of quantum physics and consciousness.
 These are the extracted triples from the first abstract.
  
