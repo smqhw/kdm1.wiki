@@ -10,7 +10,6 @@ First, our code. This is a simple task: open the desired file, use spaCy to perf
 These are the extracted triples from the first abstract.
 
 <img src="https://user-images.githubusercontent.com/77996454/111200206-df6dc100-8597-11eb-93af-c92a065adb97.png" alt="alt text" width="700" height="350">
-
 <img src="(https://user-images.githubusercontent.com/77996454/111200232-e4327500-8597-11eb-850a-7602de76f659.png" alt="alt text" width="700" height="350">
 
  
