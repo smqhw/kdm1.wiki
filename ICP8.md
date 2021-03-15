@@ -13,6 +13,8 @@ These are the extracted triples from the first abstract.
 <img src="https://user-images.githubusercontent.com/77996454/111200232-e4327500-8597-11eb-850a-7602de76f659.png" alt="alt text" width="700" height="350">
  
 Here are the extracted triples from the second abstract.
+<img src="https://user-images.githubusercontent.com/77996454/111202884-c7e40780-859a-11eb-8427-e5bb259927d8.png" alt="alt text" width="700" height="350">
+
 
  
 I received fewer triplets than I had anticipated. As an experiment, I wrote a brief story and ran it through the code. I received more triplets than previous trials:
