@@ -27,5 +27,8 @@ Now it is time to construct the ontology for these abstracts. I've chosen the `a
 After defining the objects and properties, and linking them via their triplet relationships, the resulting ontological web looks like this:
 
 <img src="https://user-images.githubusercontent.com/77996454/111203294-34f79d00-859b-11eb-9bc0-fa2c0b86047b.png" alt="alt text" width="700" height="350">
+4. Video is provided in the Code file
 
-This is an awesome visualization of the abstract. An ontology created from an entire paper would appear much denser. I think for the architecture to be as accurate as possible, a weighing system should consider the number of times a particular triplet appears, and give more frequent triplets more importance (similar to LDA).
+5. Conclusion
+
+This is an awesome visualization of the abstract. An ontology created from an entire paper would appear much denser. I think for the architecture to be as accurate as possible, a weighing system should consider the number of times a particular triplet appears, and give more frequent triplets more importance.
