@@ -52,7 +52,7 @@ Applied the frequency and inverse document frequency on the X_test and X_train
 <img src="https://user-images.githubusercontent.com/77996454/114612978-c75d9000-9c70-11eb-88e0-36bf63e82a1c.png" alt="alt text" width="700" height="350">
 
 
-Now, Building a deep learning model. I have selected the model as "sequential" and added 3 layers to the model with dropout values is 0.5 which means 50% of the information is getting dropped. And used the "Adam optimizer algorithm" with learning_rate=0.001. Added the early stopping with min mode and patience=2 means so that it will stop if the two consecutive 'val_loss' are increasing in order. Once done with the model building, Fitting the model.
+Now, Building a deep learning model. I have selected the model as "sequential" and added 3 layers to the model with dropout values is 0.6 which means 60% of the information is getting dropped. And used the "Adam optimizer algorithm" with learning_rate=0.001. Added the early stopping with min mode and patience=2 means so that it will stop if the two consecutive 'val_loss' are increasing in order. Once done with the model building, Fitting the model.
 
 <img src="https://user-images.githubusercontent.com/77996454/114612980-c75d9000-9c70-11eb-99b8-858100986600.png" alt="alt text" width="700" height="350">
 
@@ -64,6 +64,11 @@ Finally, calculated the Test accuracy and prediction of the model.
 
 A) Change the train/test ratio
 I have changed the train/test ratios to 0.2/0.8 & 0.4/0.6 and observed the below changes in the test accuracy.
+	
+                      Train     Test	Test Accuracy
+Original	        70	30	0.927361
+Changed values 1	80	20	0.89416
+Changed values 2	60	40	0.8694
 
 
 
@@ -72,20 +77,38 @@ From the above table, we can say that the Test accuracy is more with the fewer T
 B) Change the number of layers
 I have added one more layer to the model and removed one to find the comparison with original values and found the below changes.
 
+                    Layers    	Test Accuracy
+Original	    3    	0.927
+Changed values 1    4   	0.866
+Changed values 2    2   	0.870
 
 
 C) Change the Dropout ratio
-I have changed the dropout ratio to 0.4 & 0.7 and observed the below changes in the test accuracy.
+I have changed the dropout ratio to 0.4 & 0.6 and observed the below changes in the test accuracy.
 
+                    Drop out    Test Accuracy
+Original	       0.5  	0.927
+Changed values 1       0.4 	0.810
+Changed values 2       0.6 	0.863
 
 
 D) Reduce the sampling of negative and neutral tweets
 I have modified the negative and neutral ratios to 5000 & 6500 and observed the below changes in the test accuracy.
-
-
+	                -ve	Neutral	Test Accuracy
+Original	        8000	8000	0.927
+Changed values 1	6000	6000	0.826
+Changed values 2	6500	6500	0.863
 
 E) Change the batch size
 I have changed the batch size values to 200 & 300 and observed the below changes in the test accuracy.
 
+                    Batch size    	Test Accuracy
+Original	     256   	       0.927
+Changed values 1     250	       0.866
+Changed values 2     300  	       0.870
+D. Video Link: Submitted in the code File
+E. Conclusion:
+i. What you have learned from the ICP - In this ICP, I have learned how to develop a deep learning model, finding the Accuracy, and build the model.
 
+ii. What the challenge you have faced - I didn't face any major challenges while doing the ICP.
 
