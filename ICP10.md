@@ -16,8 +16,9 @@ Next I have downloaded the Review data and read using the read_csv  file.
 <img src="https://user-images.githubusercontent.com/77996454/114612957-c62c6300-9c70-11eb-929f-618145e16373.png" alt="alt text" width="700" height="400">
  
 
-Next, I had dropped the unnecessary columns in the dataset and then calculated the polarity. After that, performed the visualization graphs using matplot library.
+Next, I had dropped the unnecessary columns in the dataset and then calculated the polarity and performed the visualization graphs using matplot library.
 
+<img src="https://user-images.githubusercontent.com/77996454/114612958-c62c6300-9c70-11eb-9002-51ef1a8135e6.png" alt="alt text" width="700" height="350">
    
 
 Next, in the data preprocessing stage, I had assigned Positive to the df_Positive, Negative to df_Negative, Neutral to df_Neutral, and then equally sampling the dataset to build the model.
