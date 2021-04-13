@@ -76,7 +76,6 @@ From the above table, we can say that the Test accuracy is more with the fewer T
 B) Change the number of layers
 I have added one more layer to the model and removed one to find the comparison with original values and found the below changes.
 
-<img src="https://user-images.githubusercontent.com/77996454/114633711-0b5f8d80-9c8f-11eb-9830-04f34d5a470b.png" alt="alt text" width="700" height="350">
 
                     Layers    	Test Accuracy
 Original	    3    	0.927
@@ -96,7 +95,7 @@ Changed values 2       0.6 	0.863
 D) Reduce the sampling of negative and neutral tweets
 I have modified the negative and neutral ratios to 6000 & 6500 and observed the below changes in the test accuracy.
 
-<img src="https://user-images.githubusercontent.com/77996454/114633708-0ac6f700-9c8f-11eb-9049-a902d8d77c12.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/114633708-0ac6f700-9c8f-11eb-9049-a902d8d77c12.png" alt="alt text" width="500" height="250">
 
 
 	                Negative  Neutral	Test Accuracy
@@ -106,6 +105,9 @@ Changed values 2	6500	  6500	    0.863
 
 E) Change the batch size
 I have changed the batch size values to 250 & 300 and observed the below changes in the test accuracy.
+
+<img src="https://user-images.githubusercontent.com/77996454/114633711-0b5f8d80-9c8f-11eb-9830-04f34d5a470b.png" alt="alt text" width="500" height="250">
+
 
                     Batch size    	Test Accuracy
 Original	     256   	       0.927
