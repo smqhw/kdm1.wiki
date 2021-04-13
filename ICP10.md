@@ -49,14 +49,17 @@ Applied Train Test Split and vectorization.
 
 Applied the frequency and inverse document frequency on the X_test and X_train
 
+<img src="https://user-images.githubusercontent.com/77996454/114612978-c75d9000-9c70-11eb-88e0-36bf63e82a1c.png" alt="alt text" width="700" height="350">
 
 
 Now, Building a deep learning model. I have selected the model as "sequential" and added 3 layers to the model with dropout values is 0.5 which means 50% of the information is getting dropped. And used the "Adam optimizer algorithm" with learning_rate=0.001. Added the early stopping with min mode and patience=2 means so that it will stop if the two consecutive 'val_loss' are increasing in order. Once done with the model building, Fitting the model.
 
+<img src="https://user-images.githubusercontent.com/77996454/114612980-c75d9000-9c70-11eb-99b8-858100986600.png" alt="alt text" width="700" height="350">
 
 
 Finally, calculated the Test accuracy and prediction of the model.
 
+<img src="https://user-images.githubusercontent.com/77996454/114612981-c75d9000-9c70-11eb-99ea-457c38853572.png" alt="alt text" width="700" height="350">
 
 
 A) Change the train/test ratio
