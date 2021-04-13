@@ -5,13 +5,14 @@ B. Objective:
 The main objective of this ICP is to work on deep learning model by changing the hyperparameter values and compare the results with the original model.
 
 C. Design Implementation:
-First, before we make the to work well without any delay we have to change the runtime type into GPU. 
+First, before we make the to work well without any delay we have to change the runtime type into GPU. And then I have imported all the libraries to build this model. 
 
 <img src="https://user-images.githubusercontent.com/77996454/114612951-c593cc80-9c70-11eb-829c-5d50ca1a038c.png" alt="alt text" width="700" height="350">
 
 
 
 Then, I had downloaded the Review data and read using the read_csv function.
+
 
  
 
