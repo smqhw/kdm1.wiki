@@ -13,7 +13,7 @@ First, before we make the to work well without any delay we have to change the r
 
 Next I have downloaded the Review data and read using the read_csv  file.
 
-<img src="https://user-images.githubusercontent.com/77996454/114612957-c62c6300-9c70-11eb-929f-618145e16373.png" alt="alt text" width="500" height="250">
+<img src="https://user-images.githubusercontent.com/77996454/114612957-c62c6300-9c70-11eb-929f-618145e16373.png" alt="alt text" width="700" height="400">
  
 
 Next, I had dropped the unnecessary columns in the dataset and then calculated the polarity. After that, performed the visualization graphs using matplot library.
