@@ -43,6 +43,9 @@ Visualizing the Text Review with Polarity Rating and applied the one-hot encodin
 Applied Train Test Split and vectorization.
 
  
+<img src="https://user-images.githubusercontent.com/77996454/114612971-c6c4f980-9c70-11eb-8175-f93471cd8b6e.png" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/77996454/114612975-c75d9000-9c70-11eb-993e-2f683419a8d4.png" alt="alt text" width="700" height="350">
 
 Applied the frequency and inverse document frequency on the X_test and X_train
 
