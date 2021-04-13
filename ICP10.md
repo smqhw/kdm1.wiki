@@ -10,7 +10,6 @@ First, before we make the to work well without any delay we have to change the r
 <img src="https://user-images.githubusercontent.com/77996454/114612951-c593cc80-9c70-11eb-829c-5d50ca1a038c.png" alt="alt text" width="700" height="350">
 
 
-> > 
 Next I have downloaded the Review data and read using the read_csv  file.
 
 <img src="https://user-images.githubusercontent.com/77996454/114612957-c62c6300-9c70-11eb-929f-618145e16373.png" alt="alt text" width="700" height="350">
@@ -65,7 +64,7 @@ Finally, calculated the Test accuracy and prediction of the model.
 A) Change the train/test ratio
 I have changed the train/test ratios to 0.2/0.8 & 0.4/0.6 and observed the below changes in the test accuracy.
 
-<img src="https://user-images.githubusercontent.com/77996454/114633708-0ac6f700-9c8f-11eb-9049-a902d8d77c12.png" alt="alt text" width="700"height="350">
+<img src="https://user-images.githubusercontent.com/77996454/114633708-0ac6f700-9c8f-11eb-9049-a902d8d77c12.png" alt="alt text" width="700" height="350">
 	
                       Train     Test	Test Accuracy
 Original	       70	30	0.927361
