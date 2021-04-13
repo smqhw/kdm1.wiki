@@ -24,8 +24,9 @@ Next, I had dropped the unnecessary columns in the dataset and then calculated t
 
 <img src="https://user-images.githubusercontent.com/77996454/114612963-c6c4f980-9c70-11eb-94db-0136af302e33.png" alt="alt text" width="700" height="350">
 
-Next, in the data preprocessing stage, I have assigned the positive to the df_Positive, Negative to df_Negative, Neutral to df_Neutral, and then equally sampling the dataset to build the model.
+Next step, in the data preprocessing stage, I have assigned the positive to the df_Positive, Negative to df_Negative, Neutral to df_Neutral, and then equally sampling the dataset to build the model.
 
+<img src="https://user-images.githubusercontent.com/77996454/114612965-c6c4f980-9c70-11eb-886f-8bb3476cfcfa.png" alt="alt text" width="700" height="350">
  
 
 After that, performed the text processing. In this stage, I had removed the stop words, punctuations and then converted the data to lower case and finally applied the method to column review text.
