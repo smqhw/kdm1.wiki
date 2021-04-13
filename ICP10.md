@@ -22,6 +22,8 @@ Next, I had dropped the unnecessary columns in the dataset and then calculated t
 
 <img src="https://user-images.githubusercontent.com/77996454/114612961-c62c6300-9c70-11eb-8c48-f565137b5b0c.png" alt="alt text" width="700" height="350">
 
+<img src="https://user-images.githubusercontent.com/77996454/114612963-c6c4f980-9c70-11eb-94db-0136af302e33.png" alt="alt text" width="700" height="350">
+
 Next, in the data preprocessing stage, I have assigned the positive to the df_Positive, Negative to df_Negative, Neutral to df_Neutral, and then equally sampling the dataset to build the model.
 
  
