@@ -36,6 +36,7 @@ Later, I have performed the text processing. In this stage, I had removed the st
 
 
 Visualizing the Text Review with Polarity Rating and applied the one-hot encoding on negative, neutral, and positive.
+<img src="https://user-images.githubusercontent.com/77996454/114612969-c6c4f980-9c70-11eb-8bae-b64000f35652.png" alt="alt text" width="700" height="350">
 
 
 
