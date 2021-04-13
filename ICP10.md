@@ -6,7 +6,7 @@ The main objective of this ICP is to work on deep learning model by changing the
 
 C. Design Implementation:
 First, before we make the to work well without any delay we have to change the runtime type into GPU. 
-<img src="https://user-images.githubusercontent.com/77996454/114612951-c593cc80-9c70-11eb-829c-5d50ca1a038c.png" alt="alt text" height="350" width="700">
+<img src="https://user-images.githubusercontent.com/77996454/114612951-c593cc80-9c70-11eb-829c-5d50ca1a038c.png" alt="alt text" height="500" width="700">
 
 
 
