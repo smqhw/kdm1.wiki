@@ -1,0 +1,74 @@
+A. Description About the ICP:
+This ICP is about analyzing and building a deep learning model using different hyperparameters and to build a deep learning model.
+
+B. Objective:
+The main objective of this ICP is to work on deep learning model by changing the hyperparameter values and compare the results with the original model.
+
+C. Design Implementation:
+First, before we make the to work well without any delay we have to change the runtime type into GPU. 
+
+
+
+Then, I had downloaded the Review data and read using the read_csv function.
+
+ 
+
+Next, I had dropped the unnecessary columns in the dataset and then calculated the polarity. After that, performed the visualization graphs using matplot library.
+
+   
+
+Next, in the data preprocessing stage, I had assigned Positive to the df_Positive, Negative to df_Negative, Neutral to df_Neutral, and then equally sampling the dataset to build the model.
+
+ 
+
+After that, performed the text processing. In this stage, I had removed the stop words, punctuations and then converted the data to lower case and finally applied the method to column review text.
+
+
+
+Visualizing the Text Review with Polarity Rating and applied the one-hot encoding on negative, neutral, and positive.
+
+
+
+Applied Train Test Split and vectorization.
+
+ 
+
+Applied the frequency and inverse document frequency on the X_test and X_train
+
+
+
+Now, Building a deep learning model. I have selected the model as "sequential" and added 3 layers to the model with dropout values is 0.5 which means 50% of the information is getting dropped. And used the "Adam optimizer algorithm" with learning_rate=0.001. Added the early stopping with min mode and patience=2 means so that it will stop if the two consecutive 'val_loss' are increasing in order. Once done with the model building, Fitting the model.
+
+
+
+Finally, calculated the Test accuracy and prediction of the model.
+
+
+
+A) Change the train/test ratio
+I have changed the train/test ratios to 0.2/0.8 & 0.4/0.6 and observed the below changes in the test accuracy.
+
+
+
+From the above table, we can say that the Test accuracy is more with the fewer Test data. If Test data is more, test accuracy is less.
+
+B) Change the number of layers
+I have added one more layer to the model and removed one to find the comparison with original values and found the below changes.
+
+
+
+C) Change the Dropout ratio
+I have changed the dropout ratio to 0.4 & 0.7 and observed the below changes in the test accuracy.
+
+
+
+D) Reduce the sampling of negative and neutral tweets
+I have modified the negative and neutral ratios to 5000 & 6500 and observed the below changes in the test accuracy.
+
+
+
+E) Change the batch size
+I have changed the batch size values to 200 & 300 and observed the below changes in the test accuracy.
+
+
+
