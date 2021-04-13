@@ -32,6 +32,7 @@ Next step, in the data preprocessing stage, I have assigned the positive to the 
 Later, I have performed the text processing. In this stage, I had removed the stop words, punctuations and then converted the data to lower case and finally applied the method to column review text.
 <img src="https://user-images.githubusercontent.com/77996454/114612967-c6c4f980-9c70-11eb-8bdb-fd84b0cc5ba6.png" alt="alt text" width="700" height="350">
 
+<img src="https://user-images.githubusercontent.com/77996454/114612969-c6c4f980-9c70-11eb-8bae-b64000f35652.png" alt="alt text" width="700" height="350">
 
 
 Visualizing the Text Review with Polarity Rating and applied the one-hot encoding on negative, neutral, and positive.
