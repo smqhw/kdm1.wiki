@@ -85,6 +85,7 @@ Changed values 2    2   	0.870
 
 C) Change the Dropout ratio
 I have changed the dropout ratio to 0.4 & 0.6 and observed the below changes in the test accuracy.
+<img src="https://user-images.githubusercontent.com/77996454/114633712-0b5f8d80-9c8f-11eb-9200-0a4f37bb4f91.png" alt="alt text" width="700" height="350">
 
                     Drop out    Test Accuracy
 Original	       0.5  	0.927
@@ -95,7 +96,7 @@ Changed values 2       0.6 	0.863
 D) Reduce the sampling of negative and neutral tweets
 I have modified the negative and neutral ratios to 6000 & 6500 and observed the below changes in the test accuracy.
 
-<img src="https://user-images.githubusercontent.com/77996454/114633708-0ac6f700-9c8f-11eb-9049-a902d8d77c12.png" alt="alt text" width="500" height="250">
+<img src="https://user-images.githubusercontent.com/77996454/114633708-0ac6f700-9c8f-11eb-9049-a902d8d77c12.png" alt="alt text" width="700" height="350">
 
 
 	                Negative  Neutral	Test Accuracy
