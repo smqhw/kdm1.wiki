@@ -20,8 +20,9 @@ Next, I had dropped the unnecessary columns in the dataset and then calculated t
 
 <img src="https://user-images.githubusercontent.com/77996454/114612958-c62c6300-9c70-11eb-9002-51ef1a8135e6.png" alt="alt text" width="700" height="350">
    
+<img src="https://user-images.githubusercontent.com/77996454/114612960-c62c6300-9c70-11eb-9df4-9509a2eed340.png" alt="alt text" width="700" height="350">
 
-Next, in the data preprocessing stage, I had assigned Positive to the df_Positive, Negative to df_Negative, Neutral to df_Neutral, and then equally sampling the dataset to build the model.
+Next, in the data preprocessing stage, I have assigned the positive to the df_Positive, Negative to df_Negative, Neutral to df_Neutral, and then equally sampling the dataset to build the model.
 
  
 
