@@ -76,7 +76,7 @@ From the above table, we can say that the Test accuracy is more with the fewer T
 B) Change the number of layers
 I have added one more layer to the model and removed one to find the comparison with original values and found the below changes.
 
-
+<img src="https://user-images.githubusercontent.com/77996454/114633713-0b5f8d80-9c8f-11eb-93e1-ad9cab02d628.png" alt="alt text" width="700" height="350">
                     Layers    	Test Accuracy
 Original	    3    	0.927
 Changed values 1    4   	0.866
