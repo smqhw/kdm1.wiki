@@ -10,7 +10,7 @@ First, before we make the to work well without any delay we have to change the r
 <img src="https://user-images.githubusercontent.com/77996454/114612951-c593cc80-9c70-11eb-829c-5d50ca1a038c.png" alt="alt text" width="700" height="350">
 
 
-
+> > 
 Next I have downloaded the Review data and read using the read_csv  file.
 
 <img src="https://user-images.githubusercontent.com/77996454/114612957-c62c6300-9c70-11eb-929f-618145e16373.png" alt="alt text" width="700" height="350">
@@ -66,10 +66,9 @@ A) Change the train/test ratio
 I have changed the train/test ratios to 0.2/0.8 & 0.4/0.6 and observed the below changes in the test accuracy.
 	
                       Train     Test	Test Accuracy
-Original	        70	30	0.927361
-Changed values 1	80	20	0.89416
-Changed values 2	60	40	0.8694
-
+Original	       70	30	0.927361
+Changed values         80	20	0.89416
+Changed values 2       60	40	0.8694
 
 
 From the above table, we can say that the Test accuracy is more with the fewer Test data. If Test data is more, test accuracy is less.
@@ -93,22 +92,25 @@ Changed values 2       0.6 	0.863
 
 
 D) Reduce the sampling of negative and neutral tweets
-I have modified the negative and neutral ratios to 5000 & 6500 and observed the below changes in the test accuracy.
-	                -ve	Neutral	Test Accuracy
-Original	        8000	8000	0.927
-Changed values 1	6000	6000	0.826
-Changed values 2	6500	6500	0.863
+I have modified the negative and neutral ratios to 6000 & 6500 and observed the below changes in the test accuracy.
+
+	                Negative Neutral	Test Accuracy
+Original	        8000	  8000	    0.927
+Changed values 1	6000	  6000	    0.826
+Changed values 2	6500	  6500	    0.863
 
 E) Change the batch size
-I have changed the batch size values to 200 & 300 and observed the below changes in the test accuracy.
+I have changed the batch size values to 250 & 300 and observed the below changes in the test accuracy.
 
                     Batch size    	Test Accuracy
 Original	     256   	       0.927
 Changed values 1     250	       0.866
 Changed values 2     300  	       0.870
-D. Video Link: Submitted in the code File
-E. Conclusion:
-i. What you have learned from the ICP - In this ICP, I have learned how to develop a deep learning model, finding the Accuracy, and build the model.
 
-ii. What the challenge you have faced - I didn't face any major challenges while doing the ICP.
+D. Video Link: Submitted in the code File
+
+E. Conclusion:
+1. What you have learned from the ICP - In this ICP, I have learned how to develop a deep learning model, finding the Accuracy, and build the model.
+
+2. What the challenge you have faced - I didn't face any major challenges while doing the ICP.
 
