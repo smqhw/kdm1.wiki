@@ -64,7 +64,6 @@ Finally, calculated the Test accuracy and prediction of the model.
 A) Change the train/test ratio
 I have changed the train/test ratios to 0.2/0.8 & 0.4/0.6 and observed the below changes in the test accuracy.
 
-<img src="https://user-images.githubusercontent.com/77996454/114633708-0ac6f700-9c8f-11eb-9049-a902d8d77c12.png" alt="alt text" width="700" height="350">
 	
                       Train     Test	Test Accuracy
 Original	       70	30	0.927361
@@ -94,6 +93,9 @@ Changed values 2       0.6 	0.863
 
 D) Reduce the sampling of negative and neutral tweets
 I have modified the negative and neutral ratios to 6000 & 6500 and observed the below changes in the test accuracy.
+
+<img src="https://user-images.githubusercontent.com/77996454/114633708-0ac6f700-9c8f-11eb-9049-a902d8d77c12.png" alt="alt text" width="700" height="350">
+
 
 	                Negative  Neutral	Test Accuracy
 Original	        8000	  8000	    0.927
