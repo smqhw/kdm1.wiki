@@ -94,7 +94,7 @@ Changed values 2       0.6 	0.863
 D) Reduce the sampling of negative and neutral tweets
 I have modified the negative and neutral ratios to 6000 & 6500 and observed the below changes in the test accuracy.
 
-	                Negative Neutral	Test Accuracy
+	                Negative  Neutral	Test Accuracy
 Original	        8000	  8000	    0.927
 Changed values 1	6000	  6000	    0.826
 Changed values 2	6500	  6500	    0.863
