@@ -25,6 +25,7 @@ Once loading the data, performed Normalization on that and reduced the pixel val
 
 
 Now, I've updated the shape values to (32, 32, 3) according to the size of the images (colored) and displayed the shape of each training & Testing image, labels.
+
 <img src="https://user-images.githubusercontent.com/77996454/115315160-be732f80-a144-11eb-9ad1-b2d937f6ff17.png" alt="alt text" width="850" height="350">
 
 Keras expects the training targets to be 10-dimensional vectors since there are 10 nodes in our Softmax output layer. Right now, our train_labels and test_labels arrays contain single integers representing the class for each image. For that, we used "to_categorical". It turns our array of class integers into an array of one-hot vectors instead. For example, 2 would become [0, 0, 1, 0, 0, 0, 0, 0, 0, 0] (it’s zero-indexed).
@@ -32,6 +33,7 @@ Keras expects the training targets to be 10-dimensional vectors since there are 
 
 
 To build a model, I have considered the below hyperparameters.
+
 <img src="https://user-images.githubusercontent.com/77996454/115315161-be732f80-a144-11eb-84f6-048e0e370bc7.png" alt="alt text" width="850" height="350">
 
 num_filters- The number of filters is the number of neurons since each neuron performs a different convolution on the input to the layer (more precisely, the neurons' input weights form convolution kernels).
@@ -42,7 +44,7 @@ pool_size - The size of the smaller matrix that will be overlaid upon the featur
 
 Once done with the hyperparameters, we need to build the model with those. Every Keras model is either built using the Sequential class, which represents a linear stack of layers, or the functional Model class, which is more customizable. We’ll be using the simpler Sequential model since our CNN will be a linear stack of layers. The first layer in any Sequential model must specify the input_shape, so we do so on Conv2D. Once this input shape is specified, Keras will automatically infer the shapes of inputs for later layers. The output Softmax layer has 10 nodes, one for each class.
 
-<img src="https://user-images.githubusercontent.com/77996454/115315162-be732f80-a144-11eb-854f-41d32619ba1d.png" alt="alt text" width="850" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/115315162-be732f80-a144-11eb-854f-41d32619ba1d.png" alt="alt text" width="850" height="250">
 
 
 Before we can begin training, we need to configure the training process. We decide on 3 key factors during the compilation.
