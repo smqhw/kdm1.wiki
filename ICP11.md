@@ -22,8 +22,7 @@ Images are colored in CIFAR-100
 Each image is 32 x 32 pixel
 Once loading the data, performed Normalization on that and reduced the pixel values from [0,255] to [-0.5, 0.5]. This will make it easier to train the model.
 
-<img src="https://user-images.githubusercontent.com/77996454/115315159-be732f80-a144-11eb-92bb-57a7b120cf0e.png" alt="alt text" width="850' height="350">
-
+<img src="https://user-images.githubusercontent.com/77996454/115316757-f62fa680-a147-11eb-9b0e-35fb096d7a6b.png" alt="alt text" width="850" height="350">
 
 
 Now, I've updated the shape values to (32, 32, 3) according to the size of the images (colored) and displayed the shape of each training & Testing image, labels.
