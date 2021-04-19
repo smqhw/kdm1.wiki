@@ -6,7 +6,7 @@ The main objective of this ICP is to implement a CNN model with a different data
 
 C. Design Implementation:
 First, I have imported all the libraries to build the model.
-<img src="https://user-images.githubusercontent.com/77996454/115315156-bdda9900-a144-11eb-8f73-904c614fa388.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77996454/115315156-bdda9900-a144-11eb-8f73-904c614fa388.png" alt="alt text" width="350" height="350">
 
 
 
