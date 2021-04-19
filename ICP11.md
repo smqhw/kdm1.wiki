@@ -14,7 +14,7 @@ First, I have imported all the libraries to build the model.
 
 About the Dataset: I have used the CIFAR-10 (Canadian Institute For Advanced Research) Dataset for this assignment. The dataset consists of 50,000 32 x 32 color images in 10 classes, with 6,000 images per class. There are 50,000 training images and 10,000 test images. These images are taken in varying lighting conditions and at different angles, and since these are colored images, and we will see that there are many variations in the color itself of similar objects.
 
-<img src="https://user-images.githubusercontent.com/77996454/115315158-be732f80-a144-11eb-9529-5e61dafc4840.png" alt="alt text" width="850' height="350">
+<img src="https://user-images.githubusercontent.com/77996454/115315158-be732f80-a144-11eb-9529-5e61dafc4840.png" alt="alt text" width="700' height="350">
 
 Key things are:
 
