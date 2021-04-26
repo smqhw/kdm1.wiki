@@ -25,7 +25,8 @@ Next reshaping the dataset for test data and predicting the values
 
 <img src="https://user-images.githubusercontent.com/77996454/116144268-23310b80-a6aa-11eb-9f3e-9a5858115f11.png" alt="alt text" width="1040" height="250">
 
-visualizing the graph clearly see that our model performed very good. It is able to accurately follow most of the unexcepted jumps/drops however, for the most recent date stamps, we can see that the model expected (predicted) lower values compared to the real values of the stock price.
+visualizing the graph can clearly see that our model performed very good. It is able to accurately follow most of the unexcepted jumps/drops however, for the most recent date stamps, we can see that the model expected (predicted) lower values compared to the real values of the stock price.
 
+<img src="https://user-images.githubusercontent.com/77996454/116144992-b10cf680-a6aa-11eb-8a48-e405e61db2e8.png" alt="alt text" width="1040" height="250">
 
 
