@@ -15,8 +15,7 @@ To normalize the data before model fitting. This will boost the performance. You
 
 <img src="https://user-images.githubusercontent.com/77996454/116142315-c46a9280-a6a7-11eb-8e93-e015830bd290.png" alt="alt text" width="1040" height="250">
 
-
-img src="https://user-images.githubusercontent.com/77996454/116142317-c5032900-a6a7-11eb-89f6-f18519cf6594.png" alt="alt text" width="1040" height="250">
+<img src="https://user-images.githubusercontent.com/77996454/116142317-c5032900-a6a7-11eb-89f6-f18519cf6594.png" alt="alt text" width="1040" height="250">
 
 <img src="https://user-images.githubusercontent.com/77996454/116142319-c5032900-a6a7-11eb-9047-befc72dbdf3c.png" alt="alt text" width="1040" height="250">
 
