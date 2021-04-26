@@ -23,5 +23,4 @@ Next reshaping the dataset for test data and predicting the values
 
 <img src="https://user-images.githubusercontent.com/77996454/116143436-25df3100-a6a9-11eb-8574-787ac093e521.png" alt="alt text" width="1080" height="250">
 
-<img src="https://user-images.githubusercontent.com/77996454/116143439-2677c780-a6a9-11eb-8432-ab632585de57.png" alt="alt text" width="700" height="250">
 
