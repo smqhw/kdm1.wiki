@@ -19,5 +19,9 @@ To normalize the data before model fitting. This will boost the performance. You
 
 <img src="https://user-images.githubusercontent.com/77996454/116142319-c5032900-a6a7-11eb-9047-befc72dbdf3c.png" alt="alt text" width="1040" height="250">
 
-Next reshaping the dataset for test data
+Next reshaping the dataset for test data and predicting the values
+
+<img src="https://user-images.githubusercontent.com/77996454/116143436-25df3100-a6a9-11eb-8574-787ac093e521.png" alt="alt text" width="1080" height="250">
+
+<img src="https://user-images.githubusercontent.com/77996454/116143439-2677c780-a6a9-11eb-8432-ab632585de57.png" alt="alt text" width="1080" height="250">
 
