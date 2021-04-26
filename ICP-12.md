@@ -29,4 +29,12 @@ visualizing the graph can clearly see that our model performed very good. It is 
 
 <img src="https://user-images.githubusercontent.com/77996454/116144992-b10cf680-a6aa-11eb-8a48-e405e61db2e8.png" alt="alt text" width="1080" height="300">
 
+D. Video Link: Submitted in Code file. 
+
+E. Conclusion:
+
+What you have learned from the ICP - In this ICP, I have learned how to build a LSTM time series and predicting the values for dataset with RNN. 
+
+what challenges you have faced - I did not face any challenges while doing the ICP.
+
 
