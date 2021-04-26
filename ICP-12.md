@@ -3,4 +3,4 @@ A. Description About the ICP: This ICP leaned me the implementation of text data
 B. Objective: The main objective of this ICP is to implement a LSTM time series and predicting the train model.
 
 C. Design Implementation: First, I have imported all the libraries to build the model.
-<img src="https://user-images.githubusercontent.com/77996454/116140166-ef071c00-a6a4-11eb-9401-d044797304e7.png" alt="alt text" width="500" height="250">
+<img src="https://user-images.githubusercontent.com/77996454/116140166-ef071c00-a6a4-11eb-9401-d044797304e7.png" alt="alt text" width="700" height="250">
