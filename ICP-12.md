@@ -10,3 +10,5 @@ C. Design Implementation: First, I have imported all the libraries to build the 
 Next step is to split the data into training and test sets to avoid overfitting and to be able to investigate the generalization ability of our model. The target value to be predicted is going to be the close stock price value.
 
 <img src="https://user-images.githubusercontent.com/77996454/116141507-c54ef480-a6a6-11eb-990c-bf639f6cddd1.png" alt="alt text" width="1040" height="250">
+
+To normalize the data before model fitting. This will boost the performance. You can read more here for the Min-Max Scaler. We have now reshaped the data into the following format (#values, #time-steps, #1 dimensional output). Now, it’s time to build the model. We will build the LSTM with 50 neurons and 4 hidden layers. Finally, we will assign 1 neuron in the output layer for predicting the normalized stock price. We will use the MSE loss function and the Adam stochastic gradient descent optimizer.
