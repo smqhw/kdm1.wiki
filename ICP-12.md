@@ -12,3 +12,11 @@ Next step is to split the data into training and test sets to avoid overfitting 
 <img src="https://user-images.githubusercontent.com/77996454/116141507-c54ef480-a6a6-11eb-990c-bf639f6cddd1.png" alt="alt text" width="1040" height="250">
 
 To normalize the data before model fitting. This will boost the performance. You can read more here for the Min-Max Scaler. We have now reshaped the data into the following format (#values, #time-steps, #1 dimensional output). Now, it’s time to build the model. We will build the LSTM with 50 neurons and 4 hidden layers. Finally, we will assign 1 neuron in the output layer for predicting the normalized stock price. We will use the MSE loss function and the Adam stochastic gradient descent optimizer.
+
+<img src="https://user-images.githubusercontent.com/77996454/116142315-c46a9280-a6a7-11eb-8e93-e015830bd290.png" alt="alt text" width="1040" height="250">
+
+
+img src="https://user-images.githubusercontent.com/77996454/116142317-c5032900-a6a7-11eb-89f6-f18519cf6594.png" alt="alt text" width="1040" height="250">
+
+<img src="https://user-images.githubusercontent.com/77996454/116142319-c5032900-a6a7-11eb-9047-befc72dbdf3c.png" alt="alt text" width="1040" height="250">
+
